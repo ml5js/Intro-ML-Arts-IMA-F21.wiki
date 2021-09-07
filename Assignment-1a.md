@@ -11,6 +11,7 @@ You are not required to make your posts publicly available, please see [these pr
 * Matthew Li -- [assignment](https://github.com/m-atthew-li/ML-by-ML/wiki/Assignment-1a)
 * Kiwi Liu -- [Assignment 1a](https://wp.nyu.edu/kiwiliurtapj/2021/09/06/assignment-1a-what-is-artificial-intelligence-and-everyday-ai-activities/)
 * Rachel Seo -- [Assignment 1a](https://wp.nyu.edu/rachelseo/assignment-1a/)
+* Alice Long - https://sites.google.com/view/asukanami/home
 * Duorfan -- [Assignment 1a](https://www.notion.so/Assignment-1a-586736a68ebe42b59b2377d050a6334f)
 * Sissi Zheng -- [Assignment 1a](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/09/06/blog-9-6/)
 * Damon Chen -- [Assignment 1a](https://wp.nyu.edu/shanghai-dc/2021/09/07/assignment-1a/)
