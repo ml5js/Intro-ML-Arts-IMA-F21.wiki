@@ -1,1 +1,0 @@
-https://wp.nyu.edu/kiwiliurtapj/2021/09/06/assignment-1a-what-is-artificial-intelligence-and-everyday-ai-activities/
