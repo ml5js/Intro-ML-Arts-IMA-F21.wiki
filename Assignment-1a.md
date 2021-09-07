@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Alex Vargas -- [Assignment 1A](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/07/assignment-1a/)
 * Elijah Alvarez -- [Assignment 1a](https://patchx86.tumblr.com/tagged/ml4art)
 * Kyle Chang -- [Assignment 1a](https://github.com/kylewenchang/MLforArts/blob/main/Assignment1A.md)
+* Evan Silverman -- [Assignment 1a](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW1.md)
