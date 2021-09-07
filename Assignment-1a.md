@@ -9,4 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Yulin Fu -- https://kenfuninja.wordpress.com/2021/09/06/response-to-a-peoples-guide-to-ai/
 * Eddie -- [Assignment 1a Reflections on A People’s Guide to AI](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/06/assignment-1a-reflections-on-a-peoples-guide-to-ai/)
 * Matthew Li -- [assignment](https://github.com/m-atthew-li/ML-by-ML/wiki/Assignment-1a)
-* Kiwi Liu -- [Assignment 1a] (https://wp.nyu.edu/kiwiliurtapj/2021/09/06/assignment-1a-what-is-artificial-intelligence-and-everyday-ai-activities/)
+* Kiwi Liu -- [Assignment 1a](https://wp.nyu.edu/kiwiliurtapj/2021/09/06/assignment-1a-what-is-artificial-intelligence-and-everyday-ai-activities/)
