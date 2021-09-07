@@ -18,4 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Alice Long -- https://sites.google.com/view/asukanami/home
 * Alex Vargas -- [Assignment 1A](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/07/assignment-1a/)
 * Elijah Alvarez -- [Assignment 1a](https://patchx86.tumblr.com/tagged/ml4art)
-* Kyle Chang -- [Assignment 1a] (https://github.com/kylewenchang/MLforArts/blob/main/Assignment1A.md)
+* Kyle Chang -- [Assignment 1a](https://github.com/kylewenchang/MLforArts/blob/main/Assignment1A.md)
