@@ -7,3 +7,4 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
 * Name -- [post title](post url)
 * Yulin Fu -- https://kenfuninja.wordpress.com/2021/09/06/response-to-a-peoples-guide-to-ai/
+* Eddie -- [Assignment 1a Reflections on A People’s Guide to AI](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/06/assignment-1a-reflections-on-a-peoples-guide-to-ai/)
