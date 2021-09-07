@@ -1,1 +1,0 @@
-Alex Vargas - [Assignment 1A](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/07/assignment-1a/)
