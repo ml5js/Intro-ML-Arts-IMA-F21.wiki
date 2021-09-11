@@ -7,3 +7,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 * Elijah - [thoughts](https://patchx86.tumblr.com/post/661806021953634304/1b-thoughts)
 * Matthew Li - [ImageNet and ML5](https://github.com/m-atthew-li/ML-by-ML/wiki/ImageNet,-ml5js)
+* Rachel - [Image Classification](https://wp.nyu.edu/rachelseo/image-classification/)
