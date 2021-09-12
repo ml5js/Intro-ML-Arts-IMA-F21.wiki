@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Matthew Li - [ImageNet and ML5](https://github.com/m-atthew-li/ML-by-ML/wiki/ImageNet,-ml5js)
 * Rachel - [Image Classification](https://wp.nyu.edu/rachelseo/image-classification/)
 * Sissi - [Happy Sunday!](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/)
+* Kyle - [imagenet](https://github.com/kylewenchang/MLforArts/blob/main/Assignment1B.md)
