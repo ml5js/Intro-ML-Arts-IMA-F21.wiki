@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Sissi - [Happy Sunday!](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/)
 * Kyle - [imagenet](https://github.com/kylewenchang/MLforArts/blob/main/Assignment1B.md)
 * Yulin - [ImageNet and Image Recognition](https://kenfuninja.wordpress.com/2021/09/11/about-imagenet-and-image-classification/)
+* Alice - [some thoughts] (https://sites.google.com/view/asukanami/machine-learning/assignment-1b)
