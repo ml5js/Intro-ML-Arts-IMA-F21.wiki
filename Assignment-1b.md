@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Kyle - [imagenet](https://github.com/kylewenchang/MLforArts/blob/main/Assignment1B.md)
 * Yulin - [ImageNet and Image Recognition](https://kenfuninja.wordpress.com/2021/09/11/about-imagenet-and-image-classification/)
 * Alice - [some thoughts](https://sites.google.com/view/asukanami/machine-learning/assignment-1b)
+* Evan - [Indisputable Proof that AI Doesn't Work: The Blog Post](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW2.md)
