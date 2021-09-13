@@ -15,7 +15,7 @@ You are not required to make your posts publicly available, please see [these pr
 * Sissi Zheng -- [Assignment 1a](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/09/06/blog-9-6/)
 * Damon Chen -- [Assignment 1a](https://wp.nyu.edu/shanghai-dc/2021/09/07/assignment-1a/)
 * Shara Tihani -- [Assignment 1a](https://shara-ml.tumblr.com/post/661641322890969088/assignment-1a)
-* Alice Long -- https://sites.google.com/view/asukanami/home
+* Alice Long -- https://sites.google.com/view/asukanami/machine-learning/assignment-1a
 * Aashna Soni -- [Assignment 1A](https://wp.nyu.edu/tischschoolofthearts-aashnasoni/)
 * Alex Vargas -- [Assignment 1A](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/07/assignment-1a/)
 * Elijah Alvarez -- [Assignment 1a](https://patchx86.tumblr.com/tagged/ml4art)
