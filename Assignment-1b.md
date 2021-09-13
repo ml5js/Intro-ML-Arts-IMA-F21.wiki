@@ -15,3 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Evan - [Indisputable Proof that AI Doesn't Work: The Blog Post](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW2.md)
 * Alex - [It works (AI)ght](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/13/assignment-1b/)
 * Eddie - [ImageNet Classification](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/12/image-classification-assignment-1b/)
+* Shara - [sunglasses/violin](https://shara-ml.tumblr.com/post/662242371558391808/assignment-1b)
