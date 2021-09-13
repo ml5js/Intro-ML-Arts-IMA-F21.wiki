@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Eddie - [ImageNet Classification](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/12/image-classification-assignment-1b/)
 * Aashna - [To identify or not to identify](https://wp.nyu.edu/tischschoolofthearts-aashnasoni/to-identify-or-not-to-identify/)
 * Shara - [sunglasses/violin](https://shara-ml.tumblr.com/post/662242371558391808/assignment-1b)
+* Duorfan - [What does a lipstick look like in the view of AI?](https://caring-trader-7ce.notion.site/MobileNet-and-image-classification-82528f272f1d452996b73ac2797471b3)
