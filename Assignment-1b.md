@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Shara - [sunglasses/violin](https://shara-ml.tumblr.com/post/662242371558391808/assignment-1b)
 * Duorfan - [What does a lipstick look like in the view of AI?](https://caring-trader-7ce.notion.site/MobileNet-and-image-classification-82528f272f1d452996b73ac2797471b3)
 * Kiwi - [selected or neglected?](https://wp.nyu.edu/kiwiliurtapj/2021/09/13/assignment-1b-image-classification/)
+* Damon - [Assignment 1b](https://wp.nyu.edu/shanghai-dc/2021/09/14/assignment-1b/)
