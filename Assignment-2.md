@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Alex - [Bias in machine learning](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/20/assignment-2/)
 * Shara - [response + documentation](https://shara-ml.tumblr.com/post/662877034236805120/assignment-2), [mike wazowski & co](https://editor.p5js.org/sharatihani2/sketches/sUecTgXts)
 * Elijah - [Ringtone or the real deal?](https://patchx86.tumblr.com/post/662412882448957440/is-it-the-real-deal-or-just-a-ringtone) [Reading Response](https://patchx86.tumblr.com/post/662415563522490368/reading-reflection)
+* Duorfan - [response and bless u~](https://caring-trader-7ce.notion.site/Week-2-61697c108a92454cbd4e799798ed625d)
