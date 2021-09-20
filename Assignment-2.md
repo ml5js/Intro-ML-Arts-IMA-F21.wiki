@@ -8,3 +8,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Evan - [How I managed to hurt my ears with transfer learning](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW3.md), [Mask Detector (sound warning)](https://editor.p5js.org/esilverm/sketches/QwZloMg_v)
 * Yulin - [reading response](https://kenfuninja.wordpress.com/2021/09/18/response-about-excavating-ai/), [snake game](https://kenfuninja.wordpress.com/2021/09/18/machine-learning-snake-game/)
 * Alex - [Bias in machine learning](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/20/assignment-2/)
+* Shara - [response + documentation](https://shara-ml.tumblr.com/post/662877034236805120/assignment-2), [mike wazowski & co](https://editor.p5js.org/sharatihani2/sketches/sUecTgXts)
