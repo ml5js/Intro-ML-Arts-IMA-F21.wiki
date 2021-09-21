@@ -13,3 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Duorfan - [response and bless u~](https://caring-trader-7ce.notion.site/Week-2-61697c108a92454cbd4e799798ed625d)
 * Rachel - [Audio classification](https://wp.nyu.edu/rachelseo/audio-classification-teachable-machine/)
 * Sissi - [NYU Card Detector with the NYU Cat Guard](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/09/20/blog-9-20-week-3/)
+* Eddie - [reading response](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/20/reflection-about-excavating-ai/), [teachable machine practice](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/21/experiment-with-machine-learning-training/)
