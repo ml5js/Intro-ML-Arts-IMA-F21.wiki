@@ -15,4 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Aashna - [Shoe detector!](https://wp.nyu.edu/tischschoolofthearts-aashnasoni/)
 * Sissi - [NYU Card Detector with the NYU Cat Guard](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/09/20/blog-9-20-week-3/)
 * Eddie - [reading response](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/20/reflection-about-excavating-ai/), [teachable machine practice](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/21/experiment-with-machine-learning-training/)
-* Kiwi - [Pear and the painting of a pear] (https://wp.nyu.edu/kiwiliurtapj/2021/09/21/assignment-2-the-power-of-images/)
+* Kiwi - [Pear and the painting of a pear](https://wp.nyu.edu/kiwiliurtapj/2021/09/21/assignment-2-the-power-of-images/)
