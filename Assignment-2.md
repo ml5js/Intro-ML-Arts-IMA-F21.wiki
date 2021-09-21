@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Elijah - [Ringtone or the real deal?](https://patchx86.tumblr.com/post/662412882448957440/is-it-the-real-deal-or-just-a-ringtone) [Reading Response](https://patchx86.tumblr.com/post/662415563522490368/reading-reflection)
 * Duorfan - [response and bless u~](https://caring-trader-7ce.notion.site/Week-2-61697c108a92454cbd4e799798ed625d)
 * Rachel - [Audio classification](https://wp.nyu.edu/rachelseo/audio-classification-teachable-machine/)
+* Sissi - [NYU Card Detector with the NYU Cat Guard] (https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/09/20/blog-9-20-week-3/)
