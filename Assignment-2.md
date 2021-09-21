@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Eddie - [reading response](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/20/reflection-about-excavating-ai/), [teachable machine practice](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/21/experiment-with-machine-learning-training/)
 * Kiwi - [Pear and the painting of a pear](https://wp.nyu.edu/kiwiliurtapj/2021/09/21/assignment-2-the-power-of-images/)
 * Damon - [UFO Game+Teachable Machine](https://wp.nyu.edu/shanghai-dc/2021/09/21/ufo-game-teachable-machine/)
+* Alice - [Bias AI](https://sites.google.com/d/1SuwXuG7p3WU34F68dMtsdpzLwSLNUfN5/p/1SUjY6L19IaZcAyjPn2WHxr_nBjZIIVvs/edit)
