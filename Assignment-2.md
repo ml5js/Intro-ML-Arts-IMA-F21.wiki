@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Damon - [UFO Game+Teachable Machine](https://wp.nyu.edu/shanghai-dc/2021/09/21/ufo-game-teachable-machine/)
 * Alice - [Bias AI](https://sites.google.com/d/1SuwXuG7p3WU34F68dMtsdpzLwSLNUfN5/p/1SUjY6L19IaZcAyjPn2WHxr_nBjZIIVvs/edit)
 * Matthew - [how much water is in my cup? also my thoughts on labelling things](https://github.com/m-atthew-li/ML-by-ML/wiki/Assignment-2)
+* Kyle - [bias/windows](https://github.com/kylewenchang/MLforArts/blob/main/Assignment2B.md)
