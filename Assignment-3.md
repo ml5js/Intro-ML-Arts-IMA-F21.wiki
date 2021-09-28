@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Yulin - [PoseNet & Thoughts](https://kenfuninja.wordpress.com/2021/09/27/posenet/)
 * Kiwi - [Model Biography and HandPose](https://wp.nyu.edu/kiwiliurtapj/2021/09/27/assignment-3-model-biography-and-handpose/)
 * Damon - [Assignment 3](https://wp.nyu.edu/shanghai-dc/2021/09/27/assignment-3-model-and-data-biography-posenet-model/)
+* Elijah - [Jump Rope Kinda](https://patchx86.tumblr.com/post/663535941612339200/jump-rope-kinda) [reading response]
