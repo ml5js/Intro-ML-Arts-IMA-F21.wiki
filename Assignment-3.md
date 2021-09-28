@@ -13,3 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Shara - [HandPose Abstract Art + Response](https://shara-ml.tumblr.com/post/663528734635278336/assignment-3), [sketch link](https://editor.p5js.org/sharatihani2/sketches/fTSpri-63)
 * Yulin - [PoseNet & Thoughts](https://kenfuninja.wordpress.com/2021/09/27/posenet/)
 * Kiwi - [Model Biography and HandPose](https://wp.nyu.edu/kiwiliurtapj/2021/09/27/assignment-3-model-biography-and-handpose/)
+* Damon - [Assignment 3](https://wp.nyu.edu/shanghai-dc/2021/09/27/assignment-3-model-and-data-biography-posenet-model/)
