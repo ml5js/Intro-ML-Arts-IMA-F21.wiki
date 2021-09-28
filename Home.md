@@ -2,6 +2,7 @@
 * [Assignment 1a](Assignment-1a)
 * [Assignment 1b](Assignment-1b)
 * [Assignment 2](Assignment-2)
+* [Assignment 3](Assignment-3)
 
 ## Other
 * [p5 and other related resources](p5-resources) 
