@@ -15,6 +15,7 @@ You are not required to make your posts publicly available, please see [these pr
 * Kiwi - [Model Biography and HandPose](https://wp.nyu.edu/kiwiliurtapj/2021/09/27/assignment-3-model-biography-and-handpose/)
 * Damon - [Assignment 3](https://wp.nyu.edu/shanghai-dc/2021/09/27/assignment-3-model-and-data-biography-posenet-model/)
 * Elijah - [Jump Rope Kinda](https://patchx86.tumblr.com/post/663535941612339200/jump-rope-kinda) [reading response]
+* Aashna - [Model Biography and Star Hands](https://wp.nyu.edu/tischschoolofthearts-aashnasoni/), [p5js link](https://editor.p5js.org/aashnasoni/sketches/E4nF6n2U_)
 * Duorfan - [Thoughts and practice on the PoseNet](https://caring-trader-7ce.notion.site/Week-3-Pose-Models-18038b8a7b454255847e3f0752f3cdd0)
 * Matthew - [Judging PoseNet](https://github.com/m-atthew-li/ML-by-ML/wiki/assignment-3) and [BluesNet](https://editor.p5js.org/matthewli/sketches/fXui1vUxm)
 * Alex - [Visible opinion](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/28/assignment-3/)
