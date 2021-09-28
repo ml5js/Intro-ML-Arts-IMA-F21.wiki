@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Evan - [What is HandPose??](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW4.md), [Counting Fingers](https://editor.p5js.org/esilverm/sketches/05gObvsQW)
 * Eddie - [PoseNet & Bodypix Practice](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/09/28/bodypix-posenet-practice/)
 * Rachel - [Application of Machine Learning Mode](https://wp.nyu.edu/rachelseo/application-of-machine-learning-model/)
+* Shara - [HandPose Abstract Art + Response](https://shara-ml.tumblr.com/post/663528734635278336/assignment-3), [sketch link](https://editor.p5js.org/sharatihani2/sketches/fTSpri-63)
