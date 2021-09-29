@@ -20,3 +20,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Matthew - [Judging PoseNet](https://github.com/m-atthew-li/ML-by-ML/wiki/assignment-3) and [BluesNet](https://editor.p5js.org/matthewli/sketches/fXui1vUxm)
 * Alex - [Visible opinion](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/09/28/assignment-3/)
 * Alice - [Posenet](https://sites.google.com/view/asukanami/machine-learning/assignment-3)
+* Kyle - [drum hands/posenet privacy](https://sites.google.com/view/asukanami/machine-learning/assignment-3)
