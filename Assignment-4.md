@@ -13,4 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Sissi - [Blog Post](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/04/blog-10-4-week5/), [Dog/Cat Pointer](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/04/blog-10-4-week5/)
 * Eddie -[Blog Post Assignment 4](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/10/05/assignment-4/)
 * Matthew -[Assignment 4!](https://github.com/m-atthew-li/ML-by-ML/wiki/assignment-4)
-* Shara -[Response & Documentation :)](https://shara-ml.tumblr.com/post/664173060308533248/assignment-4)
+* Shara - [Response & Documentation](https://shara-ml.tumblr.com/post/664173060308533248/assignment-4)
