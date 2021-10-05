@@ -10,7 +10,6 @@ You are not required to make your posts publicly available, please see [these pr
 * Evan - [AI can only count to 4](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW5.md), [Counting Fingers 2](https://editor.p5js.org/esilverm/sketches/CZL6yFE_j)
 * Elijah - [Blog Post reading](https://patchx86.tumblr.com/post/664158356942028800/rebecca-fiebrink) [sketch post](https://patchx86.tumblr.com/post/664158356942028800/rebecca-fiebrink)
 * Yulin - [blog post](https://kenfuninja.wordpress.com/2021/10/05/creative-machine-learning/)[M/W classifier](https://kenfuninja.wordpress.com/2021/10/05/m-w-classifier/)
-* Kiwi - [Assignment 4 – self-trained machine learning model] (https://wp.nyu.edu/kiwiliurtapj/2021/10/05/assignment-4-self-trained-machine-learning-model/)
 * Sissi - [Blog Post](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/04/blog-10-4-week5/)
 * Eddie -[Blog Post Assignment 4](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/10/05/assignment-4/)
 * Matthew -[Assignment 4!](https://github.com/m-atthew-li/ML-by-ML/wiki/assignment-4)
@@ -18,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Alex - [Do machines have a place in art?](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/10/05/assignment-4/)
 * Damon - [Assignment 4](https://wp.nyu.edu/shanghai-dc/2021/10/05/assignment-4/)
 * Duorfan - [Reflection & train a model](https://caring-trader-7ce.notion.site/Week-4-Train-a-model-cf1c29c1aae04485b68099e64553ecd8)
+* Kiwi - [Assignment 4 – self-trained machine learning model](https://wp.nyu.edu/kiwiliurtapj/2021/10/05/assignment-4-self-trained-machine-learning-model/)
