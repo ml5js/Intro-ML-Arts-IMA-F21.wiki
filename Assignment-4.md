@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Evan - [AI can only count to 4](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW5.md), [Counting Fingers 2](https://editor.p5js.org/esilverm/sketches/CZL6yFE_j)
 * Elijah - [Blog Post reading](https://patchx86.tumblr.com/post/664158356942028800/rebecca-fiebrink) [sketch post](https://patchx86.tumblr.com/post/664158356942028800/rebecca-fiebrink)
 * Yulin - [blog post](https://kenfuninja.wordpress.com/2021/10/05/creative-machine-learning/)[M/W classifier](https://kenfuninja.wordpress.com/2021/10/05/m-w-classifier/)
+* Sissi - [Blog Post](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/04/blog-10-4-week5/), [Dog/Cat Pointer](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/04/blog-10-4-week5/)
