@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Yulin - [blog post](https://kenfuninja.wordpress.com/2021/10/05/creative-machine-learning/)[M/W classifier](https://kenfuninja.wordpress.com/2021/10/05/m-w-classifier/)
 * Sissi - [Blog Post](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/04/blog-10-4-week5/), [Dog/Cat Pointer](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/04/blog-10-4-week5/)
 * Eddie -[Blog Post Assignment 4](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/10/05/assignment-4/)
+* Matthew -[Assignment 4!](https://github.com/m-atthew-li/ML-by-ML/wiki/assignment-4)
