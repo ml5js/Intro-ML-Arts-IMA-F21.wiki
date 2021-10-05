@@ -6,7 +6,7 @@
 
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
 * Name - [title blog post](url), [title p5 sketch](url)
-* Rachel - [Real-time Machine Learning](https://wp.nyu.edu/rachelseo/wp-admin/post.php?post=714&action=edit), [Pose detector: Mood checker](https://editor.p5js.org/cs6240/sketches/_U4M7JDZY)
+* Rachel - [Real-time Machine Learning](https://wp.nyu.edu/rachelseo/realtime-machine-learning/), [Pose detector: Mood checker](https://editor.p5js.org/cs6240/sketches/_U4M7JDZY)
 * Evan - [AI can only count to 4](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW5.md), [Counting Fingers 2](https://editor.p5js.org/esilverm/sketches/CZL6yFE_j)
 * Elijah - [Blog Post reading](https://patchx86.tumblr.com/post/664158356942028800/rebecca-fiebrink) [sketch post](https://patchx86.tumblr.com/post/664158356942028800/rebecca-fiebrink)
 * Yulin - [blog post](https://kenfuninja.wordpress.com/2021/10/05/creative-machine-learning/)[M/W classifier](https://kenfuninja.wordpress.com/2021/10/05/m-w-classifier/)
