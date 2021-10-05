@@ -15,3 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Matthew -[Assignment 4!](https://github.com/m-atthew-li/ML-by-ML/wiki/assignment-4)
 * Shara - [Response & Documentation](https://shara-ml.tumblr.com/post/664173060308533248/assignment-4)
 * Alex - [Do machines have a place in art?](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/10/05/assignment-4/)
+* Damon - [Assignment 4](https://wp.nyu.edu/shanghai-dc/2021/10/05/assignment-4/)
