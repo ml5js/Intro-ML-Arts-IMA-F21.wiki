@@ -4,8 +4,8 @@
 * [Assignment 2](Assignment-2)
 * [Assignment 3](Assignment-3)
 * [Assignment 4](Assignment-4)
-* [Assignment 5a](Assignment 5a)
-* [Assignment 5b](Assignment 5b)
+* [Assignment 5a](Assignment-5a)
+* [Assignment 5b](Assignment-5b)
 
 
 ## Other
