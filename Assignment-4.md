@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Duorfan - [Reflection & train a model](https://caring-trader-7ce.notion.site/Week-4-Train-a-model-cf1c29c1aae04485b68099e64553ecd8)
 * Kiwi - [Assignment 4 – self-trained machine learning model](https://wp.nyu.edu/kiwiliurtapj/2021/10/05/assignment-4-self-trained-machine-learning-model/)
 * Kyle - [art/machines; assignment 4](https://github.com/kylewenchang/MLforArts/blob/main/Assignment4.md)
+* Alice - [self train model](https://sites.google.com/view/asukanami/machine-learning/assignment-4)
