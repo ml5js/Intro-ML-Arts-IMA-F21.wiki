@@ -6,7 +6,7 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Rachel - [Datasets](https://wp.nyu.edu/rachelseo/datasets/)
 * Duorfan - [World happiness & steps](https://caring-trader-7ce.notion.site/Assignment-5a-557f32e1955440219600a98d21cc7fd7)
 * Matthew - [bees and music](https://nice-cloak-482.notion.site/MACHINE-LEARNING-85b67a6592754356a44195452e41be49)
-* Yulin - [Ye's Lyrics](https://wordpress.com/post/kenfuninja.wordpress.com/343)
+* Yulin - [Ye's Lyrics](https://kenfuninja.wordpress.com/2021/10/14/datasets/)
 * EddieL - [Datasets research](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/10/14/research-about-datasets/)
 * Sissi - [Neural networks + Kittens = !!!](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/13/blog-5-10-13-data/)
 * ELijah - [BOOKS](https://patchx86.tumblr.com/post/664984294709673984/dataset)
