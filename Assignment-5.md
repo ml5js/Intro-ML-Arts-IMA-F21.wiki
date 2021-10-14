@@ -15,6 +15,7 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Alice - [Anime Rating](https://sites.google.com/view/asukanami/machine-learning/assignment-5)
 * Saira - [Cats & Pedestrians](https://sairaversusthemachines.tumblr.com/post/665033418162208768/ml-arts-5a)
 * Evan - [git commit -m](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW6a.md)
+* Kiwi - [Covid19 tweets]{https://wp.nyu.edu/kiwiliurtapj/2021/10/14/assignment-5a-database/}
 
 ### Assignment B
 Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/06_data). Complete the [assignment 5b](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/06_data/README.md#assignment-5b) and post a link to your work below. -- ***Due Monday, Oct 18, 12pm*** (You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.)
