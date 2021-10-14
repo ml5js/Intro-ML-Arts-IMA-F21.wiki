@@ -20,3 +20,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Kiwi - [Assignment 4 – self-trained machine learning model](https://wp.nyu.edu/kiwiliurtapj/2021/10/05/assignment-4-self-trained-machine-learning-model/)
 * Kyle - [art/machines; assignment 4](https://github.com/kylewenchang/MLforArts/blob/main/Assignment4.md)
 * Alice - [self train model](https://sites.google.com/view/asukanami/machine-learning/assignment-4)
+* Aashna - [Training the machine](https://wp.nyu.edu/tischschoolofthearts-aashnasoni/machine-learning-for-human-creative-practice/)
