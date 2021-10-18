@@ -1,5 +1,11 @@
 ## Instructions
 
+### Assignment B
+Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/06_data). Complete the [assignment 5b](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/06_data/README.md#assignment-5b) and post a link to your work below. -- ***Due Monday, Oct 18, 12pm*** (You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.)
+* Name - [title blog post](url), [title p5 sketch](url)
+* Matthew - [doodleCam](https://www.notion.so/ML-DOODLENET-a82b22975b744951ab56f10405931d5a), [doodleCam](https://editor.p5js.org/matthewli/sketches/j1FbUq8X2)
+* Rachel - [Mood Checker 2](https://wp.nyu.edu/rachelseo/advanced-mood-checker/), [Mood Checker p5.js](https://editor.p5js.org/cs6240/sketches/wa97vZ-OJ)
+
 ### Assignment A
 Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/05_cnn). Complete [assignment 5a](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/05_cnn/README.md#assignment-5a) and post a link to a dataset below. -- ***Due Wednesday, Oct 13, 12pm***
 * Name - [link to dataset](URL)
@@ -18,9 +24,3 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Kiwi - [Covid19 tweets](https://wp.nyu.edu/kiwiliurtapj/2021/10/14/assignment-5a-database/)
 * Alex - [Measuring belief in conspiracy theories/Screen Time](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/10/14/assignment-5a/)
 * Kyle - [twitter loves ___](https://github.com/kylewenchang/MLforArts/blob/main/Assignment5A.md)
-
-### Assignment B
-Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/06_data). Complete the [assignment 5b](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/06_data/README.md#assignment-5b) and post a link to your work below. -- ***Due Monday, Oct 18, 12pm*** (You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.)
-* Name - [title blog post](url), [title p5 sketch](url)
-* Matthew - [doodleCam](https://www.notion.so/ML-DOODLENET-a82b22975b744951ab56f10405931d5a), [doodleCam](https://editor.p5js.org/matthewli/sketches/j1FbUq8X2)
-* Rachel - [Mood Checker 2](https://wp.nyu.edu/rachelseo/advanced-mood-checker/), [Mood Checker p5.js](https://editor.p5js.org/cs6240/sketches/wa97vZ-OJ)
