@@ -5,6 +5,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Name - [title blog post](url), [title p5 sketch](url)
 * Matthew - [doodleCam](https://www.notion.so/ML-DOODLENET-a82b22975b744951ab56f10405931d5a), [doodleCam](https://editor.p5js.org/matthewli/sketches/j1FbUq8X2)
 * Rachel - [Mood Checker 2](https://wp.nyu.edu/rachelseo/advanced-mood-checker/), [Mood Checker p5.js](https://editor.p5js.org/cs6240/sketches/wa97vZ-OJ)
+* Sissi - [Music + Doodle](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/18/blog-10-18-week-7/)
 
 ### Assignment A
 Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/05_cnn). Complete [assignment 5a](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/05_cnn/README.md#assignment-5a) and post a link to a dataset below. -- ***Due Wednesday, Oct 13, 12pm***
