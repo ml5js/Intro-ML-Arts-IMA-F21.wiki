@@ -11,6 +11,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Damon - [Assignment 5](https://wp.nyu.edu/shanghai-dc/2021/10/19/assignment-5/)
 * Alice - [hand raising 2](https://sites.google.com/view/asukanami/machine-learning/assignment-5b)
 * Shara - [handpose continued](https://shara-ml.tumblr.com/post/665480540801089536/assignment-5), [sketch](https://editor.p5js.org/sharatihani2/sketches/gK7bHtidk)
+* Duorfan - [DoodleNet & Handpose](https://caring-trader-7ce.notion.site/DoodleNet-Handpose-model-dd0f0273e9154d5e86bf26ce33a98212)
 
 ### Assignment A
 Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/05_cnn). Complete [assignment 5a](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/05_cnn/README.md#assignment-5a) and post a link to a dataset below. -- ***Due Wednesday, Oct 13, 12pm***
