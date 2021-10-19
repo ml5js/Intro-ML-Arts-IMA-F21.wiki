@@ -27,3 +27,4 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Kiwi - [Covid19 tweets](https://wp.nyu.edu/kiwiliurtapj/2021/10/14/assignment-5a-database/)
 * Alex - [Measuring belief in conspiracy theories/Screen Time](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/10/14/assignment-5a/)
 * Kyle - [twitter loves ___](https://github.com/kylewenchang/MLforArts/blob/main/Assignment5A.md)
+* Yulin - [Nose Drawing Recognition](https://kenfuninja.wordpress.com/2021/10/19/webcam-doodle-classifier/)
