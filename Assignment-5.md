@@ -9,7 +9,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Elijah - [blog post](https://patchx86.tumblr.com/post/665428123650785280/doodle-net-with-fingies) [Sketch](https://editor.p5js.org/ea2329/sketches/3Rxdz4l5P)
 * Eddie - [Doodle develop practice](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/10/19/doodle-develop-with-web-camera/)
 * Damon - [Assignment 5](https://wp.nyu.edu/shanghai-dc/2021/10/19/assignment-5/)
-* Alice - [https://sites.google.com/view/asukanami/machine-learning/assignment-5b](Raising Hand2)
+* Alice - [hand raising 2](https://sites.google.com/view/asukanami/machine-learning/assignment-5b)
 
 ### Assignment A
 Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/05_cnn). Complete [assignment 5a](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/05_cnn/README.md#assignment-5a) and post a link to a dataset below. -- ***Due Wednesday, Oct 13, 12pm***
