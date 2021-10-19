@@ -9,6 +9,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Elijah - [blog post](https://patchx86.tumblr.com/post/665428123650785280/doodle-net-with-fingies) [Sketch](https://editor.p5js.org/ea2329/sketches/3Rxdz4l5P)
 * Eddie - [Doodle develop practice](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/10/19/doodle-develop-with-web-camera/)
 * Damon - [Assignment 5](https://wp.nyu.edu/shanghai-dc/2021/10/19/assignment-5/)
+* Aashna -[DoodleNet Development](https://wp.nyu.edu/tischschoolofthearts-aashnasoni/doodle-net/)
 * Alice - [hand raising 2](https://sites.google.com/view/asukanami/machine-learning/assignment-5b)
 * Shara - [handpose continued](https://shara-ml.tumblr.com/post/665480540801089536/assignment-5), [sketch](https://editor.p5js.org/sharatihani2/sketches/gK7bHtidk)
 * Duorfan - [DoodleNet & Handpose](https://caring-trader-7ce.notion.site/DoodleNet-Handpose-model-dd0f0273e9154d5e86bf26ce33a98212)
