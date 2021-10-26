@@ -8,5 +8,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Name - [title blog post](url), [title p5 sketch](url)
 * Rachel - [Friendly AIs](https://wp.nyu.edu/rachelseo/friendly-ais/)
 * Matthew - [Markov and queer chatbots](https://nice-cloak-482.notion.site/ML-MARKOV-text-generation-34283df0df8d4e48b2f96293d41ca2cb)
-
-
+* Eddie - [text generation models practice and reflections](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/10/26/assignment-7-text-generation/)
