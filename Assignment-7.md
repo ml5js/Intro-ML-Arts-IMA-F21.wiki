@@ -11,4 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Eddie - [text generation models practice and reflections](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/10/26/assignment-7-text-generation/)
 * Yulin - [Lyrics generator & Reflection](https://kenfuninja.wordpress.com/2021/10/25/lyrics-generator/)
 * Sissi - [Week8](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/10/26/week-8-blog-10-26/)
-* Kiwi - [Reflection](https://wp.nyu.edu/kiwiliurtapj/2021/10/26/assignment-6-reflection-the-cultivability-of-ai/)
+* Kiwi - [Reflection](https://wp.nyu.edu/kiwiliurtapj/2021/10/26/assignment-6-reflection-the-cultivability-of-ai/),[Pride and Prejudice Robot (question mark?)](https://wp.nyu.edu/kiwiliurtapj/2021/10/26/assignment-7-coding-pride-and-prejudice-robot-question-mark/)
