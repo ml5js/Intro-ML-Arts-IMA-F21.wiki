@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Duorfan - [Reflection & CharRNN](https://caring-trader-7ce.notion.site/Reflection-CharRNN-605230993ece4141b4d1fabe43f098c3)
 * Aashna - [CharRNN and reading response](https://wp.nyu.edu/tischschoolofthearts-aashnasoni/charrnn-and-reading-reponse/)
 * Damon - [Assignment 7](https://wp.nyu.edu/shanghai-dc/2021/10/26/assignment-7-2/)
+* Alice - [SketchRNN](https://sites.google.com/view/asukanami/machine-learning/assignment-7)
