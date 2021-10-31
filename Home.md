@@ -6,6 +6,7 @@
 * [Assignment 4](Assignment-4)
 * [Assignment 5](Assignment-5)
 * [Assignment 7](Assignment-7)
+* [Assignment 8](Assignment-8)
 
 
 ## Other
