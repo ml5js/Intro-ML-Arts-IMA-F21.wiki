@@ -8,5 +8,6 @@
 * Sissi - [style2paints](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/11/01/week-9-blog-11-1/)
 * Elijah - [Cartoonify](https://patchx86.tumblr.com/post/666707297434730496/runway-ml-cartoonify)
 * Yulin - [Kandinsky](https://kenfuninja.wordpress.com/2021/11/02/runwayml/)
+* Duorfan - [First Order Motion Model](https://caring-trader-7ce.notion.site/RunwayML-04dcf36c10ad40f087b4c33275a1e184)
 
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
