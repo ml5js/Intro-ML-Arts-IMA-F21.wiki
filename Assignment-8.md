@@ -10,5 +10,6 @@
 * Yulin - [Kandinsky](https://kenfuninja.wordpress.com/2021/11/02/runwayml/)
 * Duorfan - [First Order Motion Model](https://caring-trader-7ce.notion.site/RunwayML-04dcf36c10ad40f087b4c33275a1e184)
 * Alice - [Image Animation Model ](https://sites.google.com/view/asukanami/machine-learning/assignment-8)
+* Shara - [Faces to Flowers](https://shara-ml.tumblr.com/post/666754079463276544/faces-to-flowers)
 
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
