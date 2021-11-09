@@ -16,6 +16,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree
 * Yulin - [Nose Drawing Recognition](https://kenfuninja.wordpress.com/2021/10/19/webcam-doodle-classifier/)
 * Kyle - [hand doodles](https://github.com/kylewenchang/MLforArts/blob/main/Assignment5B.md)
 * Kiwi - [one-stroke DoodleNet](https://wp.nyu.edu/kiwiliurtapj/2021/10/27/assignment-5b-one-stroke-doodlenet/)
+* Alex - [Doodle Net Pose Net](https://wp.nyu.edu/tischschoolofthearts-alexmachinelearning/2021/11/09/assignment-5b/)
 
 ### Assignment A
 Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/05_cnn). Complete [assignment 5a](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/05_cnn/README.md#assignment-5a) and post a link to a dataset below. -- ***Due Wednesday, Oct 13, 12pm***
