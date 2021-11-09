@@ -11,3 +11,4 @@
 * Damon - [Assignment 9](https://wp.nyu.edu/shanghai-dc/2021/11/09/assignment-9/)
 * Rachel - [Glitch + Runway](https://wp.nyu.edu/rachelseo/glitch-runway/) 
 * Eddie - [Glitch & Runway](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/11/09/glitch-runway/)
+* Duorfan - [unsuccessful Monet Glitch & Runway](https://caring-trader-7ce.notion.site/RunwayML-p5-js-2f34a7ab031a4a87a5e9402fecedd38c)
