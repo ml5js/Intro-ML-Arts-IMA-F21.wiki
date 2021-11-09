@@ -8,3 +8,4 @@
 * Aashna - [Cat Model (Glitch x Runway)](https://wp.nyu.edu/tischschoolofthearts-aashnasoni/cat-image-generation-runwayml-and-glitch/)
 * Sissi - [Do you want to build a snowman?](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/11/08/week-10-do-you-wanna-build-a-snowman/)
 * Yulin - [Graffiti Style](https://kenfuninja.wordpress.com/2021/11/09/graffiti-runwayml/)
+* Damon - [Assignment 9](https://wp.nyu.edu/shanghai-dc/2021/11/09/assignment-9/)
