@@ -14,3 +14,4 @@
 * Duorfan - [Monet Runway & Glitch](https://caring-trader-7ce.notion.site/RunwayML-p5-js-2f34a7ab031a4a87a5e9402fecedd38c)
 * Kiwi - [Pokemon generator](https://wp.nyu.edu/kiwiliurtapj/2021/11/09/assignment-9-pokemon-generator/)
 * Alice - [Glich runway](https://sites.google.com/view/asukanami/machine-learning/assignment-9)
+* Matthew - [STYLEGAN'D MY FACE](https://nice-cloak-482.notion.site/ML-STYLEGAN2-6c7039fee31a463b982ff345addcd60c)
