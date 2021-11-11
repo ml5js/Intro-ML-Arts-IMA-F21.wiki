@@ -9,6 +9,9 @@
 * [Assignment 8](Assignment-8)
 * [Assignment 9](Assignment-9)
 
+## Final
+* [Final Proposals](Final-Proposals)
+* [Final Presentations](Final-Presentations)
 
 ## Other
 * [p5 and other related resources](p5-resources) 
