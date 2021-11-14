@@ -8,17 +8,16 @@
 
 ## Thursday, 11/18
 * Name -- [blog title](post url), [slides title](slides url)
-* Kiwi --
 * Sissi --
 * Duorfan --
 * Rachel --
 * Elijah --
-* Eddie --
+* Eddie and Yulin --
 * Matthew --
-* Yulin --
 
 ## Tuesday 11/23
 * Name -- [blog title](post url), [slides title](slides url)
+* Kiwi --
 * Alice --
 * Damon --
 * Shara --
