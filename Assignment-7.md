@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Damon - [Assignment 7](https://wp.nyu.edu/shanghai-dc/2021/10/26/assignment-7-2/)
 * Alice - [SketchRNN](https://sites.google.com/view/asukanami/machine-learning/assignment-7)
 * Kyle - [Colonized AI/Moby Dick Text Generation](https://github.com/kylewenchang/MLforArts/blob/main/Assignment7.md)
+* Saira - [Communist Manifesto Markov Chains](https://sairaversusthemachines.tumblr.com/post/667943238821429248/assignment-7)
