@@ -20,3 +20,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Alice - [SketchRNN](https://sites.google.com/view/asukanami/machine-learning/assignment-7)
 * Kyle - [Colonized AI/Moby Dick Text Generation](https://github.com/kylewenchang/MLforArts/blob/main/Assignment7.md)
 * Saira - [Shrek Markov Chains](https://sairaversusthemachines.tumblr.com/post/667943238821429248/assignment-7)
+* Evan - [Gibberish by Markov](https://github.com/esilverm/IMNY-224-Blog/blob/main/content/HW7.md)
