@@ -11,12 +11,12 @@
 * Sissi -- [Proposal Slides](https://docs.google.com/presentation/d/1Xek4JJFEYnT_AXdZiKRUskHcwI9RE7XOSUzhoS7a0h0/edit?usp=sharing), [Blog](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/11/17/final-proposal-finger-drum/)
 * Duorfan --
 * Rachel --
-* Elijah --
 * Eddie and Yulin -- [Project Proposal](https://docs.google.com/presentation/d/1TtPWDCpSg_48Qz6sPoA-u47A-AXqTsAbMxATeqqdU04/edit#slide=id.p)
 * Matthew --
 
 ## Tuesday 11/23
 * Name -- [blog title](post url), [slides title](slides url)
+* Elijah --
 * Kiwi --
 * Alice --
 * Damon --
