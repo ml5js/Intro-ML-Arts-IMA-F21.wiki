@@ -8,7 +8,7 @@
 
 ## Thursday, 11/18
 * Name -- [blog title](post url), [slides title](slides url)
-* Sissi --
+* Sissi -- [Proposal Slides](https://docs.google.com/presentation/d/1Xek4JJFEYnT_AXdZiKRUskHcwI9RE7XOSUzhoS7a0h0/edit?usp=sharing), [Blog](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/11/17/final-proposal-finger-drum/)
 * Duorfan --
 * Rachel --
 * Elijah --
