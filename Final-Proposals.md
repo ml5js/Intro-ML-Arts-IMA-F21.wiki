@@ -12,7 +12,7 @@
 * Duorfan --
 * Rachel --
 * Elijah --
-* Eddie and Yulin -- [project proposal](https://docs.google.com/presentation/d/1TtPWDCpSg_48Qz6sPoA-u47A-AXqTsAbMxATeqqdU04/edit#slide=id.p)
+* Eddie and Yulin -- [Project Proposal](https://docs.google.com/presentation/d/1TtPWDCpSg_48Qz6sPoA-u47A-AXqTsAbMxATeqqdU04/edit#slide=id.p)
 * Matthew --
 
 ## Tuesday 11/23
