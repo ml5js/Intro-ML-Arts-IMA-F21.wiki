@@ -21,7 +21,7 @@
 * Alice --
 * Damon --
 * Shara --
-* Evan --
+* Evan -- [comic strip gan](https://docs.google.com/presentation/d/1jACctqhZhtFcJj8uR-h5xaq4Why8f5KjUKuTB3Ei1to/edit?usp=sharing)
 * Alex --
 * Aashna --
 * Saira --
