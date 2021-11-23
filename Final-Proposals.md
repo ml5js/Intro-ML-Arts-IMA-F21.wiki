@@ -19,7 +19,7 @@
 * Duorfan -- [Hogwarts Slides](https://docs.google.com/presentation/d/1o8t0s2yDE2UBtXAvpfqqbRdkCt7nAQhkThJPIy3J0N4/edit?usp=sharing)
 * Kiwi -- [RecipeGAN](https://docs.google.com/presentation/d/1NZ_b0aby9gmoO_ctTvogH2xBQa6NaDGhc0Gha0b4I4M/edit?usp=sharing)
 * Alice -- [Vtuber from scratch](https://docs.google.com/presentation/d/16nk4seyqhUyyuaszA-DYI4utjoeKT70NeunTh9IWfl0/edit?usp=sharing)
-* Damon --
+* Damon -- [StyleGan Particle System](https://www.canva.com/design/DAEwj8jBvBY/9UNzV4un2VMBNBSmCP01xA/view?utm_content=DAEwj8jBvBY&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
 * Shara & Aashna -- [art installation](https://docs.google.com/presentation/d/1kF_AP7j0dZaOuE-XW-BrN0aJqRvtWNIV3t7s5DzDWlQ/edit#slide=id.g103869c6550_2_1614)
 * Evan -- [comic strip gan](https://docs.google.com/presentation/d/1jACctqhZhtFcJj8uR-h5xaq4Why8f5KjUKuTB3Ei1to/edit?usp=sharing)
 * Alex -- [Read the Room](https://docs.google.com/presentation/d/1c-uxfSXTWBmCrQHbLLNwiOQBLaF38s7SOqAPPexpU0w/edit?usp=sharing)
