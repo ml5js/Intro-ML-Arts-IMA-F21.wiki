@@ -16,7 +16,7 @@
 ## Tuesday 11/23
 * Name -- [blog title](post url), [slides title](slides url)
 * Elijah --
-* Duorfan -- [Hogwarts](https://docs.google.com/presentation/d/1o8t0s2yDE2UBtXAvpfqqbRdkCt7nAQhkThJPIy3J0N4/edit?usp=sharing)
+* Duorfan -- [Hogwarts Slides](https://docs.google.com/presentation/d/1o8t0s2yDE2UBtXAvpfqqbRdkCt7nAQhkThJPIy3J0N4/edit?usp=sharing)
 * Kiwi -- [RecipeGAN](https://docs.google.com/presentation/d/1NZ_b0aby9gmoO_ctTvogH2xBQa6NaDGhc0Gha0b4I4M/edit?usp=sharing)
 * Alice --
 * Damon --
