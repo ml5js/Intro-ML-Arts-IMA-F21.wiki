@@ -18,7 +18,7 @@
 * Elijah --
 * Duorfan -- [Hogwarts Slides](https://docs.google.com/presentation/d/1o8t0s2yDE2UBtXAvpfqqbRdkCt7nAQhkThJPIy3J0N4/edit?usp=sharing)
 * Kiwi -- [RecipeGAN](https://docs.google.com/presentation/d/1NZ_b0aby9gmoO_ctTvogH2xBQa6NaDGhc0Gha0b4I4M/edit?usp=sharing)
-* Alice --
+* Alice -- [Vtuber from scratch](https://docs.google.com/presentation/d/16nk4seyqhUyyuaszA-DYI4utjoeKT70NeunTh9IWfl0/edit?usp=sharing)
 * Damon --
 * Shara --
 * Evan -- [comic strip gan](https://docs.google.com/presentation/d/1jACctqhZhtFcJj8uR-h5xaq4Why8f5KjUKuTB3Ei1to/edit?usp=sharing)
