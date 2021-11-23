@@ -22,7 +22,7 @@
 * Damon --
 * Shara --
 * Evan -- [comic strip gan](https://docs.google.com/presentation/d/1jACctqhZhtFcJj8uR-h5xaq4Why8f5KjUKuTB3Ei1to/edit?usp=sharing)
-* Alex --
+* Alex -- [Read the Room](https://docs.google.com/presentation/d/1c-uxfSXTWBmCrQHbLLNwiOQBLaF38s7SOqAPPexpU0w/edit?usp=sharing)
 * Aashna --
 * Saira --
 * Kyle -- long short term story: [presentation](https://docs.google.com/presentation/d/14W27nJJ2wRXtDuYVCsrMHbVvpZGlR6dNB77GvJaaJD0/edit?usp=sharing)/[blog post](https://github.com/kylewenchang/MLforArts/blob/main/FinalProjectProposal.md)
