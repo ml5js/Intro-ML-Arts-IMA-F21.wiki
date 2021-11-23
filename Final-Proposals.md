@@ -17,7 +17,7 @@
 * Name -- [blog title](post url), [slides title](slides url)
 * Elijah --
 * Duorfan --
-* Kiwi --
+* Kiwi -- [RecipeGAN](https://docs.google.com/presentation/d/1NZ_b0aby9gmoO_ctTvogH2xBQa6NaDGhc0Gha0b4I4M/edit?usp=sharing)
 * Alice --
 * Damon --
 * Shara --
