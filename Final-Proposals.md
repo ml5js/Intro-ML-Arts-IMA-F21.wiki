@@ -25,4 +25,4 @@
 * Alex --
 * Aashna --
 * Saira --
-* Kyle --
+* Kyle -- long short term story: [presentation](https://docs.google.com/presentation/d/14W27nJJ2wRXtDuYVCsrMHbVvpZGlR6dNB77GvJaaJD0/edit?usp=sharing)/[blog post](https://github.com/kylewenchang/MLforArts/blob/main/FinalProjectProposal.md)
