@@ -7,7 +7,7 @@
 * Kyle --
 * Damon --
 * Kiwi --
-* Shara --
+* Shara and Aashna --
 * Sissi --
 * Alice --
 * Evan --
@@ -17,8 +17,6 @@
 * Saira --
 * Duorfan --
 * Matthew --
-* Aashna --
-* Eddie --
+* Eddie and Yulin --
 * Elijah --
 * Rachel --
-* Yulin --
