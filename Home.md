@@ -11,6 +11,7 @@
 
 ## Final
 * [Final Proposals](Final-Proposals)
+* [Final Check-Ins](Final-Check-Ins)
 * [Final Presentations](Final-Presentations)
 
 ## Other
