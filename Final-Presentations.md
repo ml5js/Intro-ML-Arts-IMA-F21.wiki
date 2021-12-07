@@ -6,7 +6,6 @@
 * Name -- [title](url)
 * Kyle --
 * Damon --
-* Kiwi --
 * Shara and Aashna --
 * Sissi --
 * Alice --
@@ -14,6 +13,7 @@
 * Alex --
 
 ## Tuesday, 12/14
+* Kiwi --
 * Saira --
 * Duorfan --
 * Matthew --
