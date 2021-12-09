@@ -9,7 +9,7 @@
 * Shara and Aashna --
 * Sissi --
 * Alice --
-* Evan --
+* Evan -- [GarfieldGAN](https://github.com/esilverm/GarfieldGAN)
 * Alex --
 
 ## Tuesday, 12/14
