@@ -16,7 +16,7 @@
 ## Tuesday 11/23
 * Name -- [blog title](post url), [slides title](slides url)
 * Elijah --
-* Duorfan -- [Hogwarts Slides](https://docs.google.com/presentation/d/1o8t0s2yDE2UBtXAvpfqqbRdkCt7nAQhkThJPIy3J0N4/edit?usp=sharing)
+* Duorfan -- [Blog](https://caring-trader-7ce.notion.site/Final-Proposal-3d6d6fa5ed8f4ce1867341144459d3a4)[Hogwarts Slides](https://docs.google.com/presentation/d/1o8t0s2yDE2UBtXAvpfqqbRdkCt7nAQhkThJPIy3J0N4/edit?usp=sharing)
 * Kiwi -- [RecipeGAN](https://docs.google.com/presentation/d/1NZ_b0aby9gmoO_ctTvogH2xBQa6NaDGhc0Gha0b4I4M/edit?usp=sharing)
 * Alice -- [Vtuber from scratch](https://docs.google.com/presentation/d/16nk4seyqhUyyuaszA-DYI4utjoeKT70NeunTh9IWfl0/edit?usp=sharing)
 * Damon -- [StyleGan Particle System](https://www.canva.com/design/DAEwj8jBvBY/9UNzV4un2VMBNBSmCP01xA/view?utm_content=DAEwj8jBvBY&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
