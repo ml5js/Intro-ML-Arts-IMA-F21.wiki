@@ -7,7 +7,7 @@
 * Kyle --
 * Damon --
 * Shara and Aashna -- [elements of art](https://docs.google.com/presentation/d/18ieDGgEN8XBG_NTvD4JREDPd0dJscVl2p2fWZde5n7Q/edit#slide=id.g10667596385_1_1589)
-* Sissi --
+* Sissi -- [FingerDrum](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/12/14/last-post/)
 * Alice --
 * Evan -- [GarfieldGAN](https://github.com/esilverm/GarfieldGAN)
 * Alex --
