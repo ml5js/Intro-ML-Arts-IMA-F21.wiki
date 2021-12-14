@@ -19,4 +19,4 @@
 * Matthew --
 * Eddie and Yulin --
 * Elijah --
-* Rachel --
+* Rachel -- [p5.js] (https://wp.nyu.edu/rachelseo/final-project-christmas-face-filters/), [slides] (https://docs.google.com/presentation/d/1KcoS1WRJMON72fcNSJLF2pez6sYK3KXfQzloPPf4mW4/edit)
