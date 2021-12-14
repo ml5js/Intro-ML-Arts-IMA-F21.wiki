@@ -15,7 +15,7 @@
 ## Tuesday, 12/14
 * Kiwi --
 * Saira --
-* Duorfan --
+* Duorfan -- [Slides for magic spells](https://docs.google.com/presentation/d/1g5E9mGjmrQ1tpEQXuEHDJ1_m2qbV0TCUcTq0uHqbtoE/edit#slide=id.g1042dc724ec_0_44)
 * Matthew --
 * Eddie and Yulin --
 * Elijah --
