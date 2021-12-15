@@ -16,7 +16,7 @@
 * Kiwi --
 * Saira --
 * Duorfan -- [Slides for magic spells](https://docs.google.com/presentation/d/1g5E9mGjmrQ1tpEQXuEHDJ1_m2qbV0TCUcTq0uHqbtoE/edit#slide=id.g1042dc724ec_0_44)
-* Matthew --
+* Matthew -- [documentation](https://nice-cloak-482.notion.site/TIME-MACHINE-LEARNING-b854075e49af438ea5464325cf864169)
 * Eddie and Yulin --
 * Elijah --
 * Rachel -- [p5.js](https://wp.nyu.edu/rachelseo/final-project-christmas-face-filters/), [slides](https://docs.google.com/presentation/d/1KcoS1WRJMON72fcNSJLF2pez6sYK3KXfQzloPPf4mW4/edit)
