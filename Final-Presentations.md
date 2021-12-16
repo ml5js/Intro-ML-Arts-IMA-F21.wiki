@@ -15,7 +15,7 @@
 ## Tuesday, 12/14
 * Kiwi -- [RecipeGAN](https://wp.nyu.edu/kiwiliurtapj/2021/12/15/final-project-recipegan/)
 * Saira --
-* Duorfan -- [Documentation](https://caring-trader-7ce.notion.site/Final-Presentation-Documentation-21a4f5a446944ead888bdfe366d96f25)[Slide](https://docs.google.com/presentation/d/1g5E9mGjmrQ1tpEQXuEHDJ1_m2qbV0TCUcTq0uHqbtoE/edit#slide=id.g1042dc724ec_0_44)
+* Duorfan -- [Documentation](https://caring-trader-7ce.notion.site/Final-Presentation-Documentation-21a4f5a446944ead888bdfe366d96f25), [Slide](https://docs.google.com/presentation/d/1g5E9mGjmrQ1tpEQXuEHDJ1_m2qbV0TCUcTq0uHqbtoE/edit#slide=id.g1042dc724ec_0_44)
 * Matthew -- [documentation](https://nice-cloak-482.notion.site/TIME-MACHINE-LEARNING-b854075e49af438ea5464325cf864169)
 * Eddie and Yulin --
 * Elijah --
