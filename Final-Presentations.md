@@ -10,7 +10,7 @@
 * Sissi -- [FingerDrum](https://wp.nyu.edu/tischschoolofthearts-sissiintrotoml/2021/12/14/last-post/)
 * Alice --
 * Evan -- [GarfieldGAN](https://github.com/esilverm/GarfieldGAN)
-* Alex --
+* Alex -- [Mood Detector](https://docs.google.com/presentation/d/1t0ufHjt60YVoRK1xEddl-Rsjz86Bp-0M-IYw6No7Np4/edit?usp=sharing)
 
 ## Tuesday, 12/14
 * Kiwi -- [RecipeGAN](https://wp.nyu.edu/kiwiliurtapj/2021/12/15/final-project-recipegan/)
