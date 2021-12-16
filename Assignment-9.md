@@ -15,4 +15,4 @@
 * Kiwi - [Pokemon generator](https://wp.nyu.edu/kiwiliurtapj/2021/11/09/assignment-9-pokemon-generator/)
 * Alice - [Glich runway](https://sites.google.com/view/asukanami/machine-learning/assignment-9)
 * Matthew - [STYLEGAN'D MY FACE](https://nice-cloak-482.notion.site/ML-STYLEGAN2-6c7039fee31a463b982ff345addcd60c)
-* Kyle - [flower gan](https://github.com/kylewenchang/MLforArts/blob/main/Assignment9.md)
+* Kyle - [flower gan!](https://github.com/kylewenchang/MLforArts/blob/main/Assignment9.md)
