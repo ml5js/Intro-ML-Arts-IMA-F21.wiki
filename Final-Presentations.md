@@ -18,5 +18,5 @@
 * Duorfan -- [Documentation](https://caring-trader-7ce.notion.site/Final-Presentation-Documentation-21a4f5a446944ead888bdfe366d96f25), [Slide](https://docs.google.com/presentation/d/1g5E9mGjmrQ1tpEQXuEHDJ1_m2qbV0TCUcTq0uHqbtoE/edit#slide=id.g1042dc724ec_0_44)
 * Matthew -- [documentation](https://nice-cloak-482.notion.site/TIME-MACHINE-LEARNING-b854075e49af438ea5464325cf864169)
 * Eddie and Yulin -- [Final Documentation](https://wp.nyu.edu/tischschoolofthearts-edluv/2021/12/16/bebes/)
-* Elijah -- [Documentation](https://www.notion.so/The-Humbling-Machine-dc4a4aaaf44e44f9ad354495a7ff5821)
+* Elijah -- [Documentation](https://glaze-foe-2a2.notion.site/The-Humbling-Machine-dc4a4aaaf44e44f9ad354495a7ff5821)
 * Rachel -- [p5.js](https://wp.nyu.edu/rachelseo/final-project-christmas-face-filters/), [slides](https://docs.google.com/presentation/d/1KcoS1WRJMON72fcNSJLF2pez6sYK3KXfQzloPPf4mW4/edit)
